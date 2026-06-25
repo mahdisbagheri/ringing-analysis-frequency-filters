@@ -1,0 +1,13 @@
+Filter,Cutoff,Order,STD_Ringing
+Ideal,20,-,46.73259
+Ideal,40,-,29.213146
+Ideal,60,-,23.856144
+Butterworth,20,1,39.776215
+Butterworth,20,2,42.39475
+Butterworth,20,4,44.654335
+Butterworth,40,1,27.019228
+Butterworth,40,2,27.343115
+Butterworth,40,4,27.840952
+Butterworth,60,1,20.925543
+Butterworth,60,2,21.265537
+Butterworth,60,4,22.278234

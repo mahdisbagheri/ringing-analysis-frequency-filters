@@ -1,0 +1,13 @@
+Filter,Cutoff,Order,Overshoot
+Ideal,20,-,1.7472432
+Ideal,40,-,1.5198683
+Ideal,60,-,1.420467
+Butterworth,20,1,1.4295985
+Butterworth,20,2,1.5396177
+Butterworth,20,4,1.6177213
+Butterworth,40,1,1.3188367
+Butterworth,40,2,1.3850158
+Butterworth,40,4,1.4650127
+Butterworth,60,1,1.2280259
+Butterworth,60,2,1.3163974
+Butterworth,60,4,1.3685784
